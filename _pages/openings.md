@@ -7,7 +7,7 @@ toc: true
 toc_sticky: true
 ---
 
-**I am recruiting PhD students for Fall 2027 and Fall 2028, postdoctoral fellows, and research interns/RAs, including remote interns where appropriate.**
+**I am recruiting PhD students for Fall 2027 and Fall 2028, as well as research interns/RAs, including remote interns where appropriate.**
 
 Prospective PhD students are encouraged to explore [PolyU's Fellowship and Scholarship Schemes](https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/), including the [Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.polyu.edu.hk/gs/prospective-students/hkpfs/) and the [PolyU Presidential PhD Fellowship Scheme (PPPFS)](https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/pppfs/). If our research interests align, please get in touch to discuss potential projects and suitable funding applications. For eligibility, application procedures, and deadlines, please consult the official scheme pages linked above.
 
@@ -21,15 +21,11 @@ We are looking for motivated researchers who want to work carefully on meaningfu
 
 ## PhD Students
 
-Prospective students should have a strong foundation in computer science, artificial intelligence, data science, bioinformatics, computational biology, biomedical engineering, or a related field. Solid programming skills, strong analytical ability, and a clear interest in our research directions are important. All applicants must meet PolyU's admission requirements and complete the University's formal application process.
+Prospective students should have a strong foundation in computer science, software engineering, or artificial intelligence. Prior knowledge of biology is not required. Solid programming skills, strong analytical ability, and a clear interest in our research directions are important. All applicants must meet PolyU's admission requirements and complete the University's formal application process.
 
-Candidates with excellent academic records (for example, a GPA above 3.8/4.0), major scholarships such as the **National Scholarship**, or strong research experience are particularly encouraged to explore **HKPFS** and **PPPFS**. Prior top-tier publications are a strong plus, but research fit, independence, technical depth, and working style are equally important.
+We especially value candidates with strong academic records and first-author publications in top-tier conferences or journals in artificial intelligence, machine learning, or data mining. Such achievements are a strong plus, but research fit, independence, technical depth, and working style are equally important. Strong candidates are encouraged to explore **HKPFS** and **PPPFS**.
 
 A PhD is a long-term research partnership. Our goal is to help students become independent researchers with a coherent agenda and a competitive track record. Applicants who have previously collaborated with the group through a research internship, visiting project, or thesis project may receive priority when there is a strong mutual fit.
-
-## Postdoctoral Fellows
-
-We welcome applicants who want to deepen an independent research agenda and strengthen their academic track record. Applicants should hold, or be close to completing, a PhD in computer science, artificial intelligence, bioinformatics, computational biology, biomedical engineering, or a related field. A strong publication record in leading machine learning, data mining, graph learning, or computational biology and biomedicine venues is preferred, together with a clear fit with the group's research directions.
 
 ## Research Interns and RAs
 
@@ -44,7 +40,6 @@ Our goal is not only to produce strong research, but also to help group members 
 To inquire about joining the group, please email [z-yang.liu@polyu.edu.hk](mailto:z-yang.liu@polyu.edu.hk). Use one of the following subject lines:
 
 - **[PhD Application] Your Name + Institution**
-- **[Postdoc Application] Your Name + Institution**
 - **[Intern/RA Application] Your Name + Institution**
 
 In your email, please briefly answer:
@@ -53,7 +48,7 @@ In your email, please briefly answer:
 2. Which one or two of my papers are most relevant to your interests, and what would you extend, improve, or question?
 3. What is the strongest evidence of your research ability, and what was your specific contribution?
 
-PhD applicants should attach a CV and academic transcript. Postdoctoral and intern/RA applicants should attach a CV. A one- to two-page research statement and contact information for two referees are strongly encouraged for all applicants. Where relevant, please include links to publications, code repositories, or project pages that demonstrate your research experience.
+PhD applicants should attach a CV and academic transcript. Intern/RA applicants should attach a CV. A one- to two-page research statement and contact information for two referees are strongly encouraged for all applicants. Where relevant, please include links to publications, code repositories, or project pages that demonstrate your research experience.
 
 Please check the [official PolyU fellowship pages](https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/) for scheme-specific eligibility requirements, application procedures, and deadlines.
 
