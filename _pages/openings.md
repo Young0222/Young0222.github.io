@@ -21,7 +21,7 @@ We are looking for motivated researchers who want to work carefully on meaningfu
 
 ## PhD Students
 
-Prospective students should have a strong foundation in computer science, software engineering, or artificial intelligence. Prior knowledge of biology is not required. Solid programming skills, strong analytical ability, and a clear interest in our research directions are important. All applicants must meet PolyU's admission requirements and complete the University's formal application process.
+Prospective students should have a strong foundation in computer science, software engineering, or artificial intelligence. Familiarity with biomedicine is valued but not required. Solid programming skills, strong analytical ability, and a clear interest in our research directions are important. All applicants must meet PolyU's admission requirements and complete the University's formal application process.
 
 We especially value candidates with strong academic records and first-author publications in top-tier conferences or journals in artificial intelligence, machine learning, or data mining. Such achievements are a strong plus, but research fit, independence, technical depth, and working style are equally important. Strong candidates are encouraged to explore **HKPFS** and **PPPFS**.
 
@@ -51,5 +51,3 @@ In your email, please briefly answer:
 PhD applicants should attach a CV and academic transcript. Intern/RA applicants should attach a CV. A one- to two-page research statement and contact information for two referees are strongly encouraged for all applicants. Where relevant, please include links to publications, code repositories, or project pages that demonstrate your research experience.
 
 Please check the [official PolyU fellowship pages](https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/) for scheme-specific eligibility requirements, application procedures, and deadlines.
-
-Due to the volume of inquiries, I apologize in advance if I am unable to reply to every message.
