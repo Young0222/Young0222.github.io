@@ -13,7 +13,7 @@ I received my Ph.D. from the [School of Software](https://www.thss.tsinghua.edu.
 
 ## Education & Experience
 
-Sep. 2025 – Present &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  💼  Postdoctoral Research Fellow &nbsp;&nbsp;&nbsp;&nbsp; Harvard Medical School 
+Sep. 2025 – Oct. 2026 &nbsp;&nbsp;&nbsp;&nbsp; 💼  Postdoctoral Research Fellow &nbsp;&nbsp;&nbsp;&nbsp; Harvard Medical School 
 
   
 Sep. 2021 – Jun. 2025 &nbsp;&nbsp;&nbsp;&nbsp; 🎓 Ph.D. in Software Engineering  &nbsp;&nbsp;&nbsp;&nbsp; Tsinghua University
