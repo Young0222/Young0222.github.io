@@ -33,7 +33,7 @@ I am currently interested in leveraging GNNs and large language models to solve 
 
 ## Contact
 
-The easiest way to reach me is email. My address is <a href="mailto:ziyang.liu@childrens.harvard.edu">ziyang.liu@childrens.harvard.edu</a>.
+The easiest way to reach me is email. My address is <a href="mailto:z-yang.liu@polyu.edu.hk">z-yang.liu@polyu.edu.hk</a>.
 
 ## What’s New
 
