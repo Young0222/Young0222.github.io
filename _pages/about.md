@@ -11,7 +11,7 @@ redirect_from:
 I joined the department in December 2026 and lead the
 <a href="https://gib-lab.github.io/">GIB Lab</a>
 <a href="https://gib-lab.github.io/">
-  <img src="/assets/images/gib-logo.png"
+  <img src="/images/gib-logo.png"
        alt="GIB Lab logo"
        style="height: 1.2em; width: auto; vertical-align: middle; margin-left: 4px;">
 </a>,
