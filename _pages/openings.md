@@ -7,7 +7,7 @@ toc: true
 toc_sticky: true
 ---
 
-**I am recruiting PhD students for Fall 2027 and Fall 2028, as well as research interns/RAs, including remote interns where appropriate.**
+**I am recruiting PhD students for Fall 2027, as well as research interns/RAs, including remote interns where appropriate.**
 
 Prospective PhD students are encouraged to explore [PolyU's Fellowship and Scholarship Schemes](https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/), including the [Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.polyu.edu.hk/gs/prospective-students/hkpfs/) and the [PolyU Presidential PhD Fellowship Scheme (PPPFS)](https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/pppfs/). If our research interests align, please get in touch to discuss potential projects and suitable funding applications. For eligibility, application procedures, and deadlines, please consult the official scheme pages linked above.
 
