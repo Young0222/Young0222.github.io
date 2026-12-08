@@ -17,7 +17,7 @@ Our group develops **graph intelligence for biomedicine**, with current interest
 - **Biological world models:** models of complex biological dynamics, including virtual cells and cellular responses to perturbations;
 - **AI for biomedicine:** single-cell and multi-omics analysis, disease understanding, and therapeutic discovery.
 
-We are looking for motivated researchers who want to work carefully on meaningful problems. Joining the group means developing a coherent research agenda through focused projects, close mentoring, rigorous experimentation, and papers held to a high standard.
+We are looking for motivated researchers who want to work carefully on meaningful problems.
 
 ## PhD Students
 
@@ -31,10 +31,6 @@ A PhD is a long-term research partnership. Our goal is to help students become i
 
 We welcome research interns and RAs who are motivated to build a strong research record in graph AI and biomedicine. Solid programming skills, critical thinking, careful reading, intellectual curiosity, and the ability to work reliably matter most. Remote arrangements may be possible for suitable projects and candidates.
 
-## Mentoring Philosophy
-
-Our goal is not only to produce strong research, but also to help group members grow into independent researchers, professors, research scientists, and entrepreneurs. We value intellectual honesty, thoughtful problem selection, technical rigor, clear communication, and sustained collaboration.
-
 ## How to Apply
 
 To inquire about joining the group, please email [z-yang.liu@polyu.edu.hk](mailto:z-yang.liu@polyu.edu.hk). Use one of the following subject lines:
@@ -45,8 +41,8 @@ To inquire about joining the group, please email [z-yang.liu@polyu.edu.hk](mailt
 In your email, please briefly answer:
 
 1. Which research question or topic would you like to work on?
-2. Which one or two of my papers are most relevant to your interests, and what would you extend, improve, or question?
-3. What is the strongest evidence of your research ability, and what was your specific contribution?
+2. What is the strongest evidence of your research ability, and what was your specific contribution?
+3. Which one or two of papers are most relevant to your interests, and what would you extend, improve, or question?
 
 PhD applicants should attach a CV and academic transcript. Intern/RA applicants should attach a CV. A one- to two-page research statement and contact information for two referees are strongly encouraged for all applicants. Where relevant, please include links to publications, code repositories, or project pages that demonstrate your research experience.
 
